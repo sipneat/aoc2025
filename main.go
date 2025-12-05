@@ -5,6 +5,7 @@ import (
 	"aoc2025/day2"
 	"aoc2025/day3"
 	"aoc2025/day4"
+	"aoc2025/day5"
 	"fmt"
 	"os"
 )
@@ -24,6 +25,9 @@ func main() {
 		case "day4":
 			fmt.Println("Day 4 Part 1 Answer: ", day4.Part1())
 			fmt.Println("Day 4 Part 2 Answer: ", day4.Part2())
+		case "day5":
+			fmt.Println("Day 5 Part 1 Answer: ", day5.Part1())
+			fmt.Println("Day 5 Part 2 Answer: ", day5.Part2())
 		default:
 			fmt.Println("Unknown Day")
 		}
